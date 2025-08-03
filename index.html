@@ -1,0 +1,134 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy More - Seu Supermercado Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="/" class="logo-link">
+                <img src="logo.png" alt="Buy More Logo" class="logo-img">
+            </a>
+            <div class="search-bar">
+                <input type="text" placeholder="O que você está procurando?">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <nav class="main-nav">
+                <a href="#offers">Ofertas</a>
+                <a href="#categories">Categorias</a>
+                <a href="#">Minha Conta</a>
+                <a href="#" class="cart-button">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>3</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section" style="background-image: url('hero-background.png');">
+            <div class="hero-content">
+                <h1>As melhores ofertas, na porta da sua casa.</h1>
+                <p>Qualidade e conveniência é no Buy More!</p>
+                <a href="#offers" class="btn btn-primary">Ver Ofertas</a>
+            </div>
+        </section>
+
+        <section id="offers" class="product-section container">
+            <h2 class="section-title">Ofertas Especiais</h2>
+            <div class="product-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card">
+                    <img src="product-apple.png" alt="Maçãs Fuji">
+                    <h3>Maçã Fuji</h3>
+                    <p class="product-price">R$ 8,99 / kg</p>
+                    <button class="btn btn-secondary">Adicionar ao Carrinho</button>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <img src="product-bread.png" alt="Pão Artesano">
+                    <h3>Pão Artesano</h3>
+                    <p class="product-price">R$ 9,50</p>
+                    <button class="btn btn-secondary">Adicionar ao Carrinho</button>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="product-card">
+                    <img src="product-milk.png" alt="Leite Integral">
+                    <h3>Leite Integral</h3>
+                    <p class="product-price">R$ 4,79</p>
+                    <button class="btn btn-secondary">Adicionar ao Carrinho</button>
+                </div>
+                <!-- Product Card 4 -->
+                <div class="product-card">
+                    <img src="product-chicken.png" alt="Filé de Frango">
+                    <h3>Filé de Frango Sadia</h3>
+                    <p class="product-price">R$ 22,90 / kg</p>
+                    <button class="btn btn-secondary">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="categories" class="categories-section">
+            <div class="container">
+                <h2 class="section-title">Nossas Categorias</h2>
+                <div class="category-grid">
+                     <div class="category-card">
+                        <img src="category-fruits.png" alt="Hortifruti">
+                        <h3>Hortifruti</h3>
+                    </div>
+                    <div class="category-card">
+                        <img src="category-meat.png" alt="Carnes e Aves">
+                        <h3>Carnes e Aves</h3>
+                    </div>
+                    <div class="category-card">
+                        <img src="category-dairy.png" alt="Laticínios e Frios">
+                        <h3>Laticínios e Frios</h3>
+                    </div>
+                    <div class="category-card">
+                        <img src="category-bakery.png" alt="Padaria">
+                        <h3>Padaria</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <img src="logo.png" alt="Buy More Logo" class="footer-logo">
+                    <p>Seu supermercado online, com tudo que você precisa.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Contato</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Siga-nos</h4>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Buy More. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
